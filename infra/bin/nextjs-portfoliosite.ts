@@ -6,9 +6,9 @@ import { NextjsPortfoliositeSiteStack } from '../lib/static-site-stack'
 
 const app = new App()
 const domainName = process.env.SITE_DOMAIN_NAME ?? 'james-ralph.com'
-const siteCertificateArn =
-  app.node.tryGetContext('certificateArn') ??
-  process.env.SITE_CERTIFICATE_ARN
+const siteCertificateArn = app.node.tryGetContext('certificateArn') as
+  | string
+  | undefined
 
 const defaultAccount = process.env.CDK_DEFAULT_ACCOUNT
 const defaultRegion = process.env.CDK_DEFAULT_REGION

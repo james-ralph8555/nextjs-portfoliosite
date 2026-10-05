@@ -88,20 +88,17 @@ export class NextjsPortfoliositeSiteStack extends Stack {
   ) {
     super(scope, id, props)
 
-    const certificate = props.certificateArn
-      ? acm.Certificate.fromCertificateArn(
-          this,
-          'SiteCertificate',
-          props.certificateArn,
-        )
-      : undefined
-
-    if (!certificate) {
-      // eslint-disable-next-line no-console
-      console.warn(
-        'SITE_CERTIFICATE_ARN (or -c certificateArn=...) is not set. Distributions will use CloudFront hostnames until redeployed with the james-ralph.com wildcard certificate.',
+    if (!props.certificateArn) {
+      throw new Error(
+        'certificateArn is required (set in infra/cdk.json context or pass -c). Deploying without it strips the custom domains from CloudFront.',
       )
     }
+
+    const certificate = acm.Certificate.fromCertificateArn(
+      this,
+      'SiteCertificate',
+      props.certificateArn,
+    )
 
     const originPolicy = new OriginRequestPolicy(this, 'OriginRequestPolicy', {
       cookieBehavior: OriginRequestCookieBehavior.none(),
@@ -202,13 +199,9 @@ export class NextjsPortfoliositeSiteStack extends Stack {
           defaultRootObject: site.defaultRootObject,
           comment: `${site.publicName} static site distribution`,
           errorResponses,
-          ...(certificate
-            ? {
-                certificate,
-                domainNames: site.domainAliases,
-                minimumProtocolVersion: SecurityPolicyProtocol.TLS_V1_2_2021,
-              }
-            : {}),
+          certificate,
+          domainNames: site.domainAliases,
+          minimumProtocolVersion: SecurityPolicyProtocol.TLS_V1_2_2021,
         },
       )
 

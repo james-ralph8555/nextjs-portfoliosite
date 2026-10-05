@@ -6,7 +6,7 @@ const projectsConfig = {
       summary:
         "Privacy-first, in-browser SQL workbench powered by DuckDB-WASM.",
       image: "/assets/homebench.webp",
-      url: "https://homebench.casa",
+      url: "https://homebench.james-ralph.com",
     },
     {
       title: "Real-Time Black Hole Simulator",
@@ -22,7 +22,7 @@ const projectsConfig = {
       summary:
         "Local first, in-browser PDF viewer + neuralTTS audiobook creator",
       image: "/assets/pagesonic.webp",
-      url: "https://page-sonic.com",
+      url: "https://page-sonic.james-ralph.com",
     },
     {
       title: "Web Audio Synthesizer",

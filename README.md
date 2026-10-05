@@ -136,8 +136,14 @@ npm run build:apps
 # Deploy both CloudFront/S3 sites with the existing wildcard certificate.
 cd infra
 npm ci
-SITE_CERTIFICATE_ARN='arn:aws:acm:us-east-1:ACCOUNT:certificate/ID' npm run deploy:portfolio
+npm run deploy:portfolio
 ```
+
+The wildcard certificate ARN lives in `infra/cdk.json` context (override with
+`-c certificateArn=...`). The site stack refuses to synthesize without it, so a
+deploy cannot silently strip custom domains. The same certificate is referenced
+by the HomeBench and PageSonic stacks (`homebench.james-ralph.com`,
+`page-sonic.james-ralph.com`) in their own repositories.
 
 To build GravityLens by itself, run `npm run build:gravitylens`.
 
