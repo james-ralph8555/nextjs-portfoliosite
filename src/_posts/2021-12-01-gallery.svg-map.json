@@ -1,0 +1,584 @@
+{
+  "version": 1,
+  "postId": "2021-12-01-gallery",
+  "generatedAt": "2026-12-30T00:00:00Z",
+  "style": "gold-fill-transparent",
+  "images": [
+    {
+      "src": "/assets/gallery/ai_img_gemini_diver_1_alt.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_diver_1_alt.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_diver_1_alt.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_diver_1_alt.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_diver_1_alt.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_diver_1_alt.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/ai_img_gemini_2.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_2.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_2.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_2.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_2.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_2.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/ai_img_gemini_3.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_3.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_3.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_3.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_3.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_3.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/ai_img_gemini_4.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_4.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_4.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_4.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_4.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_4.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/ai_img_gemini_loom.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_loom.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_loom.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_loom.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_loom.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_loom.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/ai_img_gemini_6.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_6.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_6.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_6.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_6.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_6.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/ai_img_gemini_lens.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/ai_img_gemini_lens.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/ai_img_gemini_lens.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/ai_img_gemini_lens.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/ai_img_gemini_lens.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/ai_img_gemini_lens.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-intro.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-intro.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-intro.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-intro.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-intro.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-intro.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-02.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-02.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-02.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-02.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-02.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-02.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-03.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-03.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-03.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-03.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-03.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-03.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-04.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-04.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-04.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-04.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-04.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-04.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-05.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-05.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-05.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-05.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-05.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-05.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-06.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-06.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-06.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-06.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-06.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-06.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-07.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-07.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-07.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-07.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-07.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-07.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-08.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-08.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-08.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-08.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-08.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-08.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    },
+    {
+      "src": "/assets/gallery/agentic-dev-10.webp",
+      "status": "ok",
+      "svgSrc": "/assets/gallery/svg/agentic-dev-10.svg",
+      "layers": [
+        {
+          "kind": "bg",
+          "src": "/assets/gallery/svg/agentic-dev-10.bg.svg",
+          "opacity": 1,
+          "blend": "normal"
+        },
+        {
+          "kind": "tone",
+          "src": "/assets/gallery/svg/agentic-dev-10.tone.svg",
+          "opacity": 0.88,
+          "blend": "normal"
+        },
+        {
+          "kind": "highlight",
+          "src": "/assets/gallery/svg/agentic-dev-10.highlight.svg",
+          "opacity": 0.72,
+          "blend": "normal"
+        },
+        {
+          "kind": "line",
+          "src": "/assets/gallery/svg/agentic-dev-10.line.svg",
+          "opacity": 0.62,
+          "blend": "normal"
+        }
+      ],
+      "palette": {
+        "dark": "#101010",
+        "mid": "#5d4a1f",
+        "bright": "#d4af37"
+      }
+    }
+  ]
+}
